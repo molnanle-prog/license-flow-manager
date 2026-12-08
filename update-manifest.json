@@ -1,0 +1,9 @@
+{
+  "app": "LicenseFlow Manager",
+  "version": "1.3.2",
+  "buildId": "20261208-170736",
+  "publishedAt": "2026-12-08T17:07:36.154110+09:00",
+  "sha256": "2bab324b6b695a2efdcffa6aa6172f047bb97d4049cb305d0f6264915fad1c5b",
+  "sizeBytes": 940320,
+  "note": "Auto-update clean UI bundle (zero secrets)"
+}
